@@ -1,0 +1,17 @@
+# 1. 初始化 Git 倉庫
+git init
+
+# 2. 將所有檔案加入暫存區 (記得先建立 .gitignore)
+git add .
+
+# 3. 提交變更並註明訊息
+git commit -m "Initial commit - PDF Parser App"
+
+# 4. 設定分支為 main
+git branch -M main
+
+# 5. 連結遠端 GitHub 倉庫 (貼上剛才複製的網址)
+git remote add origin https://github.com/你的帳號/PdfParserApp.git
+
+# 6. 推送程式碼
+git push -u origin main
